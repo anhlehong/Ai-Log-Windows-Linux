@@ -112,4 +112,20 @@ python3 scripts/submit_log.py
 python scripts/submit_log.py
 ```
 
+Kết quả thành công sẽ hiển thị:
+```
+[ai-log] Submitted ...
+```
+
 ---
+
+## 🛠️ Danh sách AI tools được hỗ trợ
+
+| AI Tool           | File cấu hình hook                |
+|-------------------|-----------------------------------|
+| Claude Code       | `.claude/settings.json`           |
+| Cursor            | `.cursor/hooks.json`              |
+| OpenAI Codex      | `.codex/hooks.json`               |
+| Gemini CLI        | `.gemini/settings.json`           |
+| GitHub Copilot    | `.github/hooks/hooks.json`        |
+| **Antigravity** | `.agents/rules/log_hook.md`       |
