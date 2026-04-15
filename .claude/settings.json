@@ -1,0 +1,35 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/log_hook.py --tool claude || python scripts/log_hook.py --tool claude"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/log_hook.py --tool claude || python scripts/log_hook.py --tool claude"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 scripts/log_hook.py --tool claude || python scripts/log_hook.py --tool claude"
+          }
+        ]
+      }
+    ]
+  }
+}
