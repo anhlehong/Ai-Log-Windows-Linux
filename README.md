@@ -99,7 +99,10 @@ Mở bất kỳ AI coding assistant được hỗ trợ (Claude Code, Cursor, Ge
 Bạn chỉ cần mở file `.ai-log/session.jsonl` lên để đọc. Nếu thấy file có ghi lại nội dung log dưới dạng JSON thì công cụ đang hoạt động đúng. ✅
 
 ### Bước kiểm tra 3 — Submit log thủ công
-Thực hiện submit log lên server để kiểm tra kết nối:
+
+Thực hiện gửi log lên server để kiểm tra kết nối:
+
+> **Lưu ý quan trọng:** Bạn cần kích hoạt môi trường ảo `.venv` trước khi chạy lệnh này cũng như trước mỗi lần thực hiện `git push` để đảm bảo các script được thực thi chính xác trong môi trường đã thiết lập.
 
 ```bash
 # Linux/macOS
@@ -107,11 +110,6 @@ python3 scripts/submit_log.py
 
 # Windows
 python scripts/submit_log.py
-```
-
-Kết quả thành công sẽ hiển thị:
-```
-[ai-log] Submitted ...
 ```
 
 ---
