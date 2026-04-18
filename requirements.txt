@@ -1,0 +1,9 @@
+mediapipe
+opencv-python
+numpy
+streamlit
+scipy
+fastdtw
+httpx
+python-dotenv
+google-genai
